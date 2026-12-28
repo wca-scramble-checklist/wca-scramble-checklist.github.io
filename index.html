@@ -2,23 +2,25 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- connect-src 'none': this page must never send anything. Keep scripts and styles in files, not inline. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffffff">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Scrambles">
-<title>Scramble checklist</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-180.png">
-<link rel="apple-touch-icon" href="icon-180.png">
-<link rel="stylesheet" href="style.css">
-<script src="theme.js"></script>
+<title>Moved to Scramble Desk</title>
+<link rel="stylesheet" href="moved.css">
 </head>
 <body>
-<main id="app"><noscript>This page needs JavaScript.</noscript></main>
-<script type="module" src="app.js"></script>
+<main>
+<h1>This page has moved</h1>
+<p>The scramble checklist is now <b>Scramble Desk</b>.</p>
+<p><a href="https://scramble-desk.github.io/">Open scramble-desk.github.io</a></p>
+<p>If this page is on your Home Screen, remove it and add the new one. Then load the schedule and paste the passcodes again: they are not copied to the new address.</p>
+<div id="old" hidden>
+<p><b>This phone still has data from the old page.</b> Delete it when the new page has your passcodes.</p>
+<button type="button" id="delete">Delete the old data</button>
+</div>
+<p id="status" role="status"></p>
+</main>
+<script src="moved.js"></script>
 </body>
 </html>
